@@ -1,0 +1,1 @@
+Git permite la creaci¢n de ramas lo que permite distintas versiones del mismo. 
