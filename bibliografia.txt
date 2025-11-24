@@ -1,1 +1,2 @@
-Chacon, S. and Straub, B. Pro Git 
+"Scott Chacon and Ben Straub. Pro Git. Apress."  
+"Ry's Git Tutorial. Smashwords (2014)" 
